@@ -104,6 +104,10 @@ To build the Windows release zip:
 
 The script uses Go from your PATH. If Go is not installed, it downloads the official Go zip into a local `go` folder, checks its SHA-256, and uses it from there. Nothing is installed on the system. The result is written to `dist`.
 
+## Notes
+
+Qrypt also serves as a testbed, so it can be tried out and evaluated for inclusion in real-life enterprise projects and environments.
+
 ## License
 
 Qrypt is licensed under the [Apache License 2.0](LICENSE).
